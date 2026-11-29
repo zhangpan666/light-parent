@@ -26,7 +26,7 @@
         <maven.compiler.source>${java.version}</maven.compiler.source>
         <maven.compiler.target>${java.version}</maven.compiler.target>
         <skipTests>true</skipTests>
-        <nexus.url>http://8.217.86.18:8081</nexus.url>
+        <nexus.url>http://8.217.237.235:8081</nexus.url>
         <spring-cloud-dependencies.version>Greenwich.RELEASE</spring-cloud-dependencies.version>
     </properties>
 
